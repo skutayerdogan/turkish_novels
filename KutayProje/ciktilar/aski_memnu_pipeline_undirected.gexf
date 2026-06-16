@@ -1,0 +1,664 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-06-16">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="8" title="explicit" type="string" />
+      <attribute id="9" title="implicit" type="string" />
+      <attribute id="10" title="evidence" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="group" type="string" />
+      <attribute id="2" title="group_id" type="string" />
+      <attribute id="3" title="kind" type="string" />
+      <attribute id="4" title="mentions" type="long" />
+      <attribute id="5" title="pagerank" type="double" />
+      <attribute id="6" title="betweenness" type="double" />
+      <attribute id="7" title="degree" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Adnan Bey" label="Adnan Bey">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="33.27" />
+        <attvalues>
+          <attvalue for="0" value="Konağın efendisi" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="230" />
+          <attvalue for="5" value="0.07842061880729573" />
+          <attvalue for="6" value="0.052832286760858195" />
+          <attvalue for="7" value="10" />
+        </attvalues>
+      </node>
+      <node id="Bihter" label="Bihter">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="49.01" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in genç eşi" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="601" />
+          <attvalue for="5" value="0.12414915237274257" />
+          <attvalue for="6" value="0.06840659340659341" />
+          <attvalue for="7" value="11" />
+        </attvalues>
+      </node>
+      <node id="Behlül" label="Behlül">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="50.09" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in yeğeni" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="640" />
+          <attvalue for="5" value="0.1273019481052502" />
+          <attvalue for="6" value="0.02153322867608582" />
+          <attvalue for="7" value="9" />
+        </attvalues>
+      </node>
+      <node id="Nihal" label="Nihal">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="70.0" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in kızı" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="1094" />
+          <attvalue for="5" value="0.18514401308836628" />
+          <attvalue for="6" value="0.0783359497645212" />
+          <attvalue for="7" value="12" />
+        </attvalues>
+      </node>
+      <node id="Bülent" label="Bülent">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="30.46" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in oğlu" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="251" />
+          <attvalue for="5" value="0.07026437615050943" />
+          <attvalue for="6" value="0.027040816326530617" />
+          <attvalue for="7" value="10" />
+        </attvalues>
+      </node>
+      <node id="Matmazel de Courton" label="Matmazel de Courton">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="24.97" />
+        <attvalues>
+          <attvalue for="0" value="Mürebbiye" />
+          <attvalue for="1" value="Ziyagil Konağı" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="279" />
+          <attvalue for="5" value="0.05430935332002308" />
+          <attvalue for="6" value="0.0076007326007326015" />
+          <attvalue for="7" value="7" />
+        </attvalues>
+      </node>
+      <node id="Firdevs Hanım" label="Firdevs Hanım">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="31.74" />
+        <attvalues>
+          <attvalue for="0" value="Bihter ve Peyker'in annesi" />
+          <attvalue for="1" value="Melih Bey Takımı" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="188" />
+          <attvalue for="5" value="0.07397729022252963" />
+          <attvalue for="6" value="0.16741889063317636" />
+          <attvalue for="7" value="9" />
+        </attvalues>
+      </node>
+      <node id="Peyker" label="Peyker">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="22.43" />
+        <attvalues>
+          <attvalue for="0" value="Bihter'in kız kardeşi" />
+          <attvalue for="1" value="Melih Bey Takımı" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="147" />
+          <attvalue for="5" value="0.0469513489674497" />
+          <attvalue for="6" value="0.011185243328100471" />
+          <attvalue for="7" value="7" />
+        </attvalues>
+      </node>
+      <node id="Nihat Bey" label="Nihat Bey">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="13.48" />
+        <attvalues>
+          <attvalue for="0" value="Peyker'in eşi" />
+          <attvalue for="1" value="Melih Bey Takımı" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="38" />
+          <attvalue for="5" value="0.020932113311276524" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Melih Bey" label="Melih Bey">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="10.0" />
+        <attvalues>
+          <attvalue for="0" value="Firdevs'in müteveffa eşi (aile adı)" />
+          <attvalue for="1" value="Melih Bey Takımı" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="0.010827364433738267" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="1" />
+        </attvalues>
+      </node>
+      <node id="Beşir" label="Beşir">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="26.41" />
+        <attvalues>
+          <attvalue for="0" value="Uşak" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="g2" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="187" />
+          <attvalue for="5" value="0.05850959064625952" />
+          <attvalue for="6" value="0.027040816326530617" />
+          <attvalue for="7" value="10" />
+        </attvalues>
+      </node>
+      <node id="Şakire Hanım" label="Şakire Hanım">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="17.55" />
+        <attvalues>
+          <attvalue for="0" value="Kalfa" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="g2" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="55" />
+          <attvalue for="5" value="0.03277594223239015" />
+          <attvalue for="6" value="0.006514913657770801" />
+          <attvalue for="7" value="7" />
+        </attvalues>
+      </node>
+      <node id="Nesrin" label="Nesrin">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="23.83" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="g2" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="82" />
+          <attvalue for="5" value="0.05100501333632292" />
+          <attvalue for="6" value="0.06357927786499216" />
+          <attvalue for="7" value="11" />
+        </attvalues>
+      </node>
+      <node id="Şayeste" label="Şayeste">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="19.55" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="g2" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="48" />
+          <attvalue for="5" value="0.03856946983348864" />
+          <attvalue for="6" value="0.02895081109366824" />
+          <attvalue for="7" value="8" />
+        </attvalues>
+      </node>
+      <node id="Cemile" label="Cemile">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="15.52" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="g2" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="40" />
+          <attvalue for="5" value="0.026862405172357474" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="6" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Adnan Bey" target="Bihter" id="0" label="Eş (karı-koca) | Aşk" weight="75">
+        <attvalues>
+          <attvalue for="8" value="Eş (karı-koca)" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Peyker" id="1" label="" weight="18">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Firdevs Hanım" id="2" label="" weight="28">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Nihat Bey" id="3" label="" weight="15">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Nihal" id="4" label="Baba–kız | Aşk" weight="101">
+        <attvalues>
+          <attvalue for="8" value="Baba–kız" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Nesrin" id="5" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Bülent" id="6" label="Baba–oğul | Aşk" weight="31">
+        <attvalues>
+          <attvalue for="8" value="Baba–oğul" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Behlül" id="7" label="" weight="60">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Matmazel de Courton" id="8" label="Ev sahibi–mürebbiye | Güven" weight="26">
+        <attvalues>
+          <attvalue for="8" value="Ev sahibi–mürebbiye" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Beşir" id="9" label="" weight="12">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Peyker" id="10" label="Kız kardeşler | Güven" weight="54">
+        <attvalues>
+          <attvalue for="8" value="Kız kardeşler" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Firdevs Hanım" id="11" label="Anne–kız | Kırgınlık" weight="70">
+        <attvalues>
+          <attvalue for="8" value="Anne–kız" />
+          <attvalue for="9" value="Kırgınlık" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nihat Bey" id="12" label="" weight="16">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Bülent" id="13" label="" weight="18">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Matmazel de Courton" id="14" label="" weight="31">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nihal" id="15" label="Üvey anne – üvey kız | Hoşlanmama" weight="142">
+        <attvalues>
+          <attvalue for="8" value="Üvey anne – üvey kız" />
+          <attvalue for="9" value="Hoşlanmama" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Beşir" id="16" label="" weight="18">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Behlül" id="17" label="Yenge–yeğen / sevgililer | Yasak aşk" weight="163">
+        <attvalues>
+          <attvalue for="8" value="Yenge–yeğen / sevgililer" />
+          <attvalue for="9" value="Yasak aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nesrin" id="18" label="" weight="19">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Şayeste" id="19" label="" weight="16">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Bülent" id="20" label="" weight="38">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Nihal" id="21" label="Nişanlı | Tek taraflı aşk" weight="208">
+        <attvalues>
+          <attvalue for="8" value="Nişanlı" />
+          <attvalue for="9" value="Tek taraflı aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Matmazel de Courton" id="22" label="" weight="40">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Beşir" id="23" label="" weight="33">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Firdevs Hanım" id="24" label="Akraba çevresi | Tutku/Heves" weight="66">
+        <attvalues>
+          <attvalue for="8" value="Akraba çevresi" />
+          <attvalue for="9" value="Tutku/Heves" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Peyker" id="25" label="" weight="36">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Nesrin" id="26" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Bülent" id="27" label="Kardeşler | Gözetme/Koruma" weight="117">
+        <attvalues>
+          <attvalue for="8" value="Kardeşler" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Şakire Hanım" id="28" label="" weight="30">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Nesrin" id="29" label="" weight="48">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Matmazel de Courton" id="30" label="Mürebbiye–öğrenci | Gözetme/Koruma" weight="88">
+        <attvalues>
+          <attvalue for="8" value="Mürebbiye–öğrenci" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Beşir" id="31" label="Uşak–hanım | Tek taraflı aşk" weight="83">
+        <attvalues>
+          <attvalue for="8" value="Uşak–hanım" />
+          <attvalue for="9" value="Tek taraflı aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Cemile" id="32" label="" weight="22">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Şayeste" id="33" label="" weight="28">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Firdevs Hanım" id="34" label="Üvey aile çevresi | Hoşlanmama" weight="58">
+        <attvalues>
+          <attvalue for="8" value="Üvey aile çevresi" />
+          <attvalue for="9" value="Hoşlanmama" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Peyker" id="35" label="" weight="20">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Nesrin" id="36" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Matmazel de Courton" id="37" label="" weight="38">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Beşir" id="38" label="" weight="39">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Cemile" id="39" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Şakire Hanım" id="40" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Şayeste" id="41" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Matmazel de Courton" target="Beşir" id="42" label="" weight="19">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Matmazel de Courton" target="Şakire Hanım" id="43" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Peyker" id="44" label="Anne–kız | Endişe" weight="38">
+        <attvalues>
+          <attvalue for="8" value="Anne–kız" />
+          <attvalue for="9" value="Endişe" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Nihat Bey" id="45" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Nesrin" id="46" label="" weight="15">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Şayeste" id="47" label="" weight="15">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Melih Bey" id="48" label="Eş (müteveffa) | Özlem" weight="4">
+        <attvalues>
+          <attvalue for="8" value="Eş (müteveffa)" />
+          <attvalue for="9" value="Özlem" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Peyker" target="Nihat Bey" id="49" label="Eş | Aşk" weight="17">
+        <attvalues>
+          <attvalue for="8" value="Eş" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Peyker" target="Nesrin" id="50" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Nesrin" id="51" label="" weight="20">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Cemile" id="52" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Şakire Hanım" id="53" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Şayeste" id="54" label="" weight="17">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şakire Hanım" target="Cemile" id="55" label="" weight="19">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şakire Hanım" target="Şayeste" id="56" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şakire Hanım" target="Nesrin" id="57" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nesrin" target="Cemile" id="58" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nesrin" target="Şayeste" id="59" label="" weight="32">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şayeste" target="Cemile" id="60" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-06-16">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="8" title="explicit" type="string" />
+      <attribute id="9" title="implicit" type="string" />
+      <attribute id="10" title="evidence" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="group" type="string" />
+      <attribute id="2" title="group_id" type="string" />
+      <attribute id="3" title="kind" type="string" />
+      <attribute id="4" title="mentions" type="long" />
+      <attribute id="5" title="pagerank" type="double" />
+      <attribute id="6" title="betweenness" type="double" />
+      <attribute id="7" title="degree" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Bihruz Bey" label="Bihruz Bey">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="70.0" />
+        <attvalues>
+          <attvalue for="0" value="Mirasyedi züppe, başkahraman" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="418" />
+          <attvalue for="5" value="0.3466416800806703" />
+          <attvalue for="6" value="0.5238095238095238" />
+          <attvalue for="7" value="8" />
+        </attvalues>
+      </node>
+      <node id="Periveş Hanım" label="Periveş Hanım">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="26.0" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'un idealize ettiği kadın" />
+          <attvalue for="1" value="Periveş çevresi" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="52" />
+          <attvalue for="5" value="0.1100857427761183" />
+          <attvalue for="6" value="0.03571428571428571" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Çengi Hanım" label="Çengi Hanım">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="14.02" />
+        <attvalues>
+          <attvalue for="0" value="Periveş'in refakatçisi" />
+          <attvalue for="1" value="Periveş çevresi" />
+          <attvalue for="2" value="g1" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="0.04563410940422936" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="2" />
+        </attvalues>
+      </node>
+      <node id="Keşfi Bey" label="Keşfi Bey">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="26.53" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'u kandıran tanıdık" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="111" />
+          <attvalue for="5" value="0.11290255068921154" />
+          <attvalue for="6" value="0.029761904761904757" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Mösyö Piyer" label="Mösyö Piyer">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="31.71" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'un Fransızca öğretmeni" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="105" />
+          <attvalue for="5" value="0.14077410760558806" />
+          <attvalue for="6" value="0.029761904761904757" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Mişel" label="Mişel">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="21.82" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'un Rum arkadaşı" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="44" />
+          <attvalue for="5" value="0.08756197771340032" />
+          <attvalue for="6" value="0.029761904761904757" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Andon" label="Andon">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="19.64" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'un arabacısı" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="38" />
+          <attvalue for="5" value="0.07587658212073728" />
+          <attvalue for="6" value="0.029761904761904757" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Kondoraki" label="Kondoraki">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="16.04" />
+        <attvalues>
+          <attvalue for="0" value="Tefeci" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="27" />
+          <attvalue for="5" value="0.056490372340729116" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="3" />
+        </attvalues>
+      </node>
+      <node id="Vasıf Bey" label="Vasıf Bey">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="10.0" />
+        <attvalues>
+          <attvalue for="0" value="Bihruz'un arkadaşı" />
+          <attvalue for="1" value="Bihruz Bey ve çevresi" />
+          <attvalue for="2" value="g0" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.024032877269315744" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Bihruz Bey" target="Mösyö Piyer" id="0" label="Öğrenci–öğretmen | Güven" weight="50">
+        <attvalues>
+          <attvalue for="8" value="Öğrenci–öğretmen" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Keşfi Bey" id="1" label="Tanıdık | Yalan/Aldatma" weight="37">
+        <attvalues>
+          <attvalue for="8" value="Tanıdık" />
+          <attvalue for="9" value="Yalan/Aldatma" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Periveş Hanım" id="2" label="Hayran olduğu kadın | Tek taraflı aşk" weight="27">
+        <attvalues>
+          <attvalue for="8" value="Hayran olduğu kadın" />
+          <attvalue for="9" value="Tek taraflı aşk" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Mişel" id="3" label="Arkadaş | İş birliği" weight="19">
+        <attvalues>
+          <attvalue for="8" value="Arkadaş" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Çengi Hanım" id="4" label="" weight="6">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Vasıf Bey" id="5" label="Arkadaş | Güven" weight="4">
+        <attvalues>
+          <attvalue for="8" value="Arkadaş" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Kondoraki" id="6" label="Borçlu–tefeci | Sömürü" weight="7">
+        <attvalues>
+          <attvalue for="8" value="Borçlu–tefeci" />
+          <attvalue for="9" value="Sömürü" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bihruz Bey" target="Andon" id="7" label="Efendi–arabacı | Bağımlılık" weight="10">
+        <attvalues>
+          <attvalue for="8" value="Efendi–arabacı" />
+          <attvalue for="9" value="Bağımlılık" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Periveş Hanım" target="Mösyö Piyer" id="8" label="" weight="4">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Periveş Hanım" target="Çengi Hanım" id="9" label="Refakatçi/arkadaş | İş birliği" weight="9">
+        <attvalues>
+          <attvalue for="8" value="Refakatçi/arkadaş" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Periveş Hanım" target="Keşfi Bey" id="10" label="Tanıdık | Yalan/Aldatma" weight="7">
+        <attvalues>
+          <attvalue for="8" value="Tanıdık" />
+          <attvalue for="9" value="Yalan/Aldatma" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Keşfi Bey" target="Mösyö Piyer" id="11" label="" weight="4">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Keşfi Bey" target="Andon" id="12" label="" weight="3">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Mösyö Piyer" target="Mişel" id="13" label="" weight="8">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Mişel" target="Kondoraki" id="14" label="" weight="3">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Mişel" target="Andon" id="15" label="" weight="6">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Andon" target="Kondoraki" id="16" label="" weight="9">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

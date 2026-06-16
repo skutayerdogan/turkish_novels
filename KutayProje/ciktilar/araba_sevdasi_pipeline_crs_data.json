@@ -1,0 +1,286 @@
+{
+  "novel": "Araba Sevdası",
+  "author": "Recaizade Mahmut Ekrem",
+  "method": "CREFT-TR otomatik (deterministik+Claude yorum)",
+  "groups": [
+    {
+      "id": "g0",
+      "name": "Bihruz Bey ve çevresi",
+      "color": [
+        201,
+        58,
+        58
+      ]
+    },
+    {
+      "id": "g1",
+      "name": "Periveş çevresi",
+      "color": [
+        54,
+        96,
+        201
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "name": "Bihruz Bey",
+      "role": "Mirasyedi züppe, başkahraman",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 418
+    },
+    {
+      "name": "Periveş Hanım",
+      "role": "Bihruz'un idealize ettiği kadın",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 52
+    },
+    {
+      "name": "Çengi Hanım",
+      "role": "Periveş'in refakatçisi",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 23
+    },
+    {
+      "name": "Keşfi Bey",
+      "role": "Bihruz'u kandıran tanıdık",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 111
+    },
+    {
+      "name": "Mösyö Piyer",
+      "role": "Bihruz'un Fransızca öğretmeni",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 105
+    },
+    {
+      "name": "Mişel",
+      "role": "Bihruz'un Rum arkadaşı",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 44
+    },
+    {
+      "name": "Andon",
+      "role": "Bihruz'un arabacısı",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 38
+    },
+    {
+      "name": "Kondoraki",
+      "role": "Tefeci",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 27
+    },
+    {
+      "name": "Vasıf Bey",
+      "role": "Bihruz'un arkadaşı",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 18
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "Bihruz Bey",
+      "object": "Mösyö Piyer",
+      "explicit": "Öğrenci–öğretmen",
+      "implicit": "Güven",
+      "weight": 50,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihruz Bey",
+      "object": "Keşfi Bey",
+      "explicit": "Tanıdık",
+      "implicit": "Yalan/Aldatma",
+      "weight": 37,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihruz Bey",
+      "object": "Periveş Hanım",
+      "explicit": "Hayran olduğu kadın",
+      "implicit": "Tek taraflı aşk",
+      "weight": 27,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihruz Bey",
+      "object": "Mişel",
+      "explicit": "Arkadaş",
+      "implicit": "İş birliği",
+      "weight": 19,
+      "evidence": ""
+    },
+    {
+      "subject": "Periveş Hanım",
+      "object": "Çengi Hanım",
+      "explicit": "Refakatçi/arkadaş",
+      "implicit": "İş birliği",
+      "weight": 9,
+      "evidence": ""
+    },
+    {
+      "subject": "Keşfi Bey",
+      "object": "Periveş Hanım",
+      "explicit": "Tanıdık",
+      "implicit": "Yalan/Aldatma",
+      "weight": 7,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihruz Bey",
+      "object": "Vasıf Bey",
+      "explicit": "Arkadaş",
+      "implicit": "Güven",
+      "weight": 4,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihruz Bey",
+      "object": "Kondoraki",
+      "explicit": "Borçlu–tefeci",
+      "implicit": "Sömürü",
+      "weight": 7,
+      "evidence": ""
+    },
+    {
+      "subject": "Andon",
+      "object": "Bihruz Bey",
+      "explicit": "Efendi–arabacı",
+      "implicit": "Bağımlılık",
+      "weight": 10,
+      "evidence": ""
+    }
+  ],
+  "cooccurrence": [
+    {
+      "a": "Bihruz Bey",
+      "b": "Mösyö Piyer",
+      "weight": 50
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Keşfi Bey",
+      "weight": 37
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Periveş Hanım",
+      "weight": 27
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Mişel",
+      "weight": 19
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Çengi Hanım",
+      "weight": 6
+    },
+    {
+      "a": "Mişel",
+      "b": "Mösyö Piyer",
+      "weight": 8
+    },
+    {
+      "a": "Mişel",
+      "b": "Periveş Hanım",
+      "weight": 2
+    },
+    {
+      "a": "Mişel",
+      "b": "Çengi Hanım",
+      "weight": 1
+    },
+    {
+      "a": "Mösyö Piyer",
+      "b": "Periveş Hanım",
+      "weight": 4
+    },
+    {
+      "a": "Mösyö Piyer",
+      "b": "Çengi Hanım",
+      "weight": 1
+    },
+    {
+      "a": "Periveş Hanım",
+      "b": "Çengi Hanım",
+      "weight": 9
+    },
+    {
+      "a": "Keşfi Bey",
+      "b": "Mişel",
+      "weight": 2
+    },
+    {
+      "a": "Keşfi Bey",
+      "b": "Periveş Hanım",
+      "weight": 7
+    },
+    {
+      "a": "Keşfi Bey",
+      "b": "Mösyö Piyer",
+      "weight": 4
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Vasıf Bey",
+      "weight": 4
+    },
+    {
+      "a": "Keşfi Bey",
+      "b": "Vasıf Bey",
+      "weight": 1
+    },
+    {
+      "a": "Mişel",
+      "b": "Vasıf Bey",
+      "weight": 1
+    },
+    {
+      "a": "Bihruz Bey",
+      "b": "Kondoraki",
+      "weight": 7
+    },
+    {
+      "a": "Andon",
+      "b": "Keşfi Bey",
+      "weight": 3
+    },
+    {
+      "a": "Kondoraki",
+      "b": "Mişel",
+      "weight": 3
+    },
+    {
+      "a": "Andon",
+      "b": "Bihruz Bey",
+      "weight": 10
+    },
+    {
+      "a": "Andon",
+      "b": "Mişel",
+      "weight": 6
+    },
+    {
+      "a": "Andon",
+      "b": "Kondoraki",
+      "weight": 9
+    },
+    {
+      "a": "Andon",
+      "b": "Mösyö Piyer",
+      "weight": 1
+    }
+  ]
+}

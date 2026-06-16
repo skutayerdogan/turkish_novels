@@ -1,0 +1,637 @@
+{
+  "novel": "Aşk-ı Memnu",
+  "author": "Halit Ziya Uşaklıgil",
+  "method": "CREFT (Chun et al., 2025) — sequential multi-agent CRS, manuel/LLM küratörlü altın referans",
+  "implicit_relationship_list": [
+    "Çatışma",
+    "İhanet",
+    "Yasak aşk (Affair)",
+    "Yardım",
+    "Fedakârlık",
+    "Bağımlılık",
+    "İntikam",
+    "Kırgınlık/Hınç",
+    "Hoşlanmama",
+    "Endişe",
+    "Tek taraflı aşk",
+    "Tutku/Heves",
+    "Aşk",
+    "Özlem",
+    "Aşk-nefret",
+    "İş birliği",
+    "Pişmanlık",
+    "Sömürü",
+    "Yalan/Aldatma",
+    "Güven",
+    "Gözetme/Koruma",
+    "Baskı",
+    "Komplo",
+    "Temkin/Şüphe",
+    "Kıskançlık"
+  ],
+  "groups": [
+    {
+      "id": "ziyagil",
+      "name": "Ziyagil Konağı (Adnan Bey)",
+      "color": [
+        201,
+        58,
+        58
+      ]
+    },
+    {
+      "id": "melih",
+      "name": "Melih Bey Takımı (Firdevs ailesi)",
+      "color": [
+        54,
+        96,
+        201
+      ]
+    },
+    {
+      "id": "hizmet",
+      "name": "Hizmetkârlar",
+      "color": [
+        64,
+        160,
+        84
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "name": "Adnan Bey",
+      "role": "Konağın efendisi, varlıklı dul",
+      "group": "ziyagil",
+      "kind": "main",
+      "mentions": 230
+    },
+    {
+      "name": "Bihter",
+      "role": "Adnan Bey'in genç ikinci eşi",
+      "group": "ziyagil",
+      "kind": "main",
+      "mentions": 601
+    },
+    {
+      "name": "Behlül",
+      "role": "Adnan Bey'in yeğeni, çapkın",
+      "group": "ziyagil",
+      "kind": "main",
+      "mentions": 640
+    },
+    {
+      "name": "Nihal",
+      "role": "Adnan Bey'in kızı",
+      "group": "ziyagil",
+      "kind": "main",
+      "mentions": 1094
+    },
+    {
+      "name": "Bülent",
+      "role": "Adnan Bey'in küçük oğlu",
+      "group": "ziyagil",
+      "kind": "sub",
+      "mentions": 250
+    },
+    {
+      "name": "Matmazel de Courton",
+      "role": "Nihal'in mürebbiyesi",
+      "group": "ziyagil",
+      "kind": "sub",
+      "mentions": 145
+    },
+    {
+      "name": "Firdevs Hanım",
+      "role": "Bihter ve Peyker'in annesi",
+      "group": "melih",
+      "kind": "main",
+      "mentions": 188
+    },
+    {
+      "name": "Peyker",
+      "role": "Bihter'in kız kardeşi",
+      "group": "melih",
+      "kind": "sub",
+      "mentions": 147
+    },
+    {
+      "name": "Nihat Bey",
+      "role": "Peyker'in eşi",
+      "group": "melih",
+      "kind": "sub",
+      "mentions": 38
+    },
+    {
+      "name": "Beşir",
+      "role": "Uşak, Nihal'e bağlı",
+      "group": "hizmet",
+      "kind": "sub",
+      "mentions": 187
+    },
+    {
+      "name": "Şayeste",
+      "role": "Hizmetçi",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 48
+    },
+    {
+      "name": "Şakire Hanım",
+      "role": "Kalfa / kâhya hanım",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 55
+    },
+    {
+      "name": "Cemile",
+      "role": "Hizmetçi",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 40
+    },
+    {
+      "name": "Nesrin",
+      "role": "Hizmetçi",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 82
+    },
+    {
+      "name": "Süleyman Efendi",
+      "role": "Konak hizmetkârı",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 9
+    },
+    {
+      "name": "Katina",
+      "role": "Rum hizmetçi",
+      "group": "hizmet",
+      "kind": "minor",
+      "mentions": 13
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "Adnan Bey",
+      "object": "Bihter",
+      "explicit": "Eş (karı-koca)",
+      "implicit": "Aşk",
+      "weight": 75,
+      "evidence": "Adnan Bey genç Bihter'e tutkuyla bağlanır, ona körü körüne güvenir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Adnan Bey",
+      "explicit": "Eş (karı-koca)",
+      "implicit": "Bağımlılık",
+      "weight": 75,
+      "evidence": "Bihter konak ve servet için evlenir; zamanla ona karşı soğur.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Behlül",
+      "explicit": "Yenge–yeğen / sevgililer",
+      "implicit": "Yasak aşk (Affair)",
+      "weight": 163,
+      "evidence": "Bihter ile Behlül arasındaki gizli, yasak ilişki romanın merkezidir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Bihter",
+      "explicit": "Sevgililer",
+      "implicit": "Tutku/Heves",
+      "weight": 163,
+      "evidence": "Behlül Bihter'e ilgi duyar ama ilişki ilerledikçe soğur ve ondan uzaklaşır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Nihal",
+      "explicit": "Nişanlı (kur yapan)",
+      "implicit": "Yalan/Aldatma",
+      "weight": 208,
+      "evidence": "Behlül, Bihter ile ilişkisini sürdürürken Nihal'e talip olur.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Behlül",
+      "explicit": "Nişanlı",
+      "implicit": "Tek taraflı aşk",
+      "weight": 208,
+      "evidence": "Nihal Behlül'e saf bir aşkla bağlanır, ihaneti öğrenince yıkılır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Nihal",
+      "explicit": "Baba–kız",
+      "implicit": "Aşk",
+      "weight": 101,
+      "evidence": "Adnan Bey kızı Nihal'e düşkündür.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Adnan Bey",
+      "explicit": "Baba–kız",
+      "implicit": "Bağımlılık",
+      "weight": 101,
+      "evidence": "Nihal babasına bağlıdır; Bihter'in eve gelişini kıskançlıkla karşılar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Nihal",
+      "explicit": "Üvey anne – üvey kız",
+      "implicit": "Kırgınlık/Hınç",
+      "weight": 142,
+      "evidence": "Bihter ile Nihal arasında baştan beri gerilim ve rekabet vardır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Bihter",
+      "explicit": "Üvey kız – üvey anne",
+      "implicit": "Hoşlanmama",
+      "weight": 142,
+      "evidence": "Nihal üvey annesi Bihter'i benimsemez, ona karşı mesafelidir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Firdevs Hanım",
+      "explicit": "Anne–kız",
+      "implicit": "Kırgınlık/Hınç",
+      "weight": 70,
+      "evidence": "Bihter annesi Firdevs'in hafifliğinden tiksinir, ona benzemekten korkar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Bihter",
+      "explicit": "Anne–kız",
+      "implicit": "Kıskançlık",
+      "weight": 70,
+      "evidence": "Firdevs, kızının zengin Adnan Bey'le evlenmesini kıskanır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Peyker",
+      "explicit": "Kız kardeşler",
+      "implicit": "Güven",
+      "weight": 54,
+      "evidence": "Bihter sırlarını zaman zaman ablası Peyker'e açar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Peyker",
+      "object": "Nihat Bey",
+      "explicit": "Eş",
+      "implicit": "Aşk",
+      "weight": 17,
+      "evidence": "Peyker, Nihat Bey ile evli, görece huzurlu bir hayat sürer.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Peyker",
+      "explicit": "Anne–kız",
+      "implicit": "Endişe",
+      "weight": 38,
+      "evidence": "Firdevs'in diğer kızı Peyker ile ilişkisi.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Adnan Bey",
+      "explicit": "Yeğen–amca",
+      "implicit": "İhanet",
+      "weight": 60,
+      "evidence": "Behlül, amcası Adnan Bey'in karısıyla ilişkiye girerek ona ihanet eder.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Behlül",
+      "explicit": "Amca–yeğen",
+      "implicit": "Güven",
+      "weight": 60,
+      "evidence": "Adnan Bey yeğeni Behlül'e güvenir, onu evine alır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Matmazel de Courton",
+      "explicit": "Öğrenci–mürebbiye",
+      "implicit": "Bağımlılık",
+      "weight": 83,
+      "evidence": "Nihal, annesiz büyürken mürebbiyesine sıkıca bağlanır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Matmazel de Courton",
+      "object": "Nihal",
+      "explicit": "Mürebbiye–öğrenci",
+      "implicit": "Gözetme/Koruma",
+      "weight": 83,
+      "evidence": "Matmazel de Courton Nihal'i bir anne gibi gözetir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Beşir",
+      "object": "Nihal",
+      "explicit": "Uşak – hanım",
+      "implicit": "Tek taraflı aşk",
+      "weight": 83,
+      "evidence": "Hasta uşak Beşir Nihal'e karşılıksız bir bağlılık/aşk besler.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Beşir",
+      "object": "Bihter",
+      "explicit": "Uşak – hanım",
+      "implicit": "Temkin/Şüphe",
+      "weight": 18,
+      "evidence": "Beşir, Bihter ile Behlül'ün ilişkisinden şüphelenir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Bülent",
+      "explicit": "Kardeşler",
+      "implicit": "Gözetme/Koruma",
+      "weight": 116,
+      "evidence": "Nihal küçük kardeşi Bülent'i korur.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Adnan Bey",
+      "explicit": "Kayınvalide / eski talip",
+      "implicit": "Kırgınlık/Hınç",
+      "weight": 28,
+      "evidence": "Firdevs bir zamanlar Adnan Bey'e ilgi duymuş, kızıyla evlenmesine içerler.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Peyker",
+      "explicit": "Geçmiş flört",
+      "implicit": "Tutku/Heves",
+      "weight": 36,
+      "evidence": "Behlül daha önce Peyker'e de ilgi göstermiştir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Matmazel de Courton",
+      "object": "Behlül",
+      "explicit": "Tanıdık",
+      "implicit": "Endişe",
+      "weight": 38,
+      "evidence": "Mürebbiye, Behlül'ün Nihal'e kur yapmasını başta destekler, sonra kaygılanır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Şayeste",
+      "object": "Bihter",
+      "explicit": "Hizmetçi – hanım",
+      "implicit": "Güven",
+      "weight": 16,
+      "evidence": "Şayeste Bihter'in hizmetindedir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Şakire Hanım",
+      "object": "Nihal",
+      "explicit": "Kalfa – hanım",
+      "implicit": "Gözetme/Koruma",
+      "weight": 30,
+      "evidence": "Konak kalfası Şakire Hanım ev işlerini ve çocukları gözetir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Cemile",
+      "object": "Nihal",
+      "explicit": "Hizmetçi – hanım",
+      "implicit": "Yardım",
+      "weight": 22,
+      "evidence": "Cemile konak hizmetinde Nihal'e yardımcı olur.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Beşir",
+      "object": "Şayeste",
+      "explicit": "Hizmetkâr arkadaşları",
+      "implicit": "İş birliği",
+      "weight": 17,
+      "evidence": "Konak hizmetkârları olarak aynı ortamda bulunurlar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Süleyman Efendi",
+      "object": "Adnan Bey",
+      "explicit": "Hizmetkâr – efendi",
+      "implicit": "Güven",
+      "weight": 2,
+      "evidence": "Süleyman Efendi konak hizmetkârıdır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Katina",
+      "object": "Bihter",
+      "explicit": "Hizmetçi – hanım",
+      "implicit": "Yardım",
+      "weight": 5,
+      "evidence": "Katina konakta hizmet eder.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nesrin",
+      "object": "Nihal",
+      "explicit": "Hizmetçi – hanım",
+      "implicit": "Yardım",
+      "weight": 48,
+      "evidence": "Nesrin konak hizmetçilerindendir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Matmazel de Courton",
+      "explicit": "Ev sahibi – mürebbiye",
+      "implicit": "Güven",
+      "weight": 26,
+      "evidence": "Adnan Bey ile kızının mürebbiyesi aynı konakta sık karşılaşır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Behlül",
+      "explicit": "Akraba çevresi / tanıdık",
+      "implicit": "Tutku/Heves",
+      "weight": 66,
+      "evidence": "Firdevs Hanım hovarda Behlül'e ilgi/yakınlık duyar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Nihal",
+      "explicit": "Üvey aile çevresi",
+      "implicit": "Hoşlanmama",
+      "weight": 58,
+      "evidence": "Firdevs ve Nihal aynı çevrede gergin biçimde bulunur.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Bülent",
+      "explicit": "Baba–oğul",
+      "implicit": "Aşk",
+      "weight": 31,
+      "evidence": "Adnan Bey küçük oğlu Bülent'e düşkündür.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Beşir",
+      "object": "Bülent",
+      "explicit": "Uşak – çocuk",
+      "implicit": "Gözetme/Koruma",
+      "weight": 38,
+      "evidence": "Beşir konakta Bülent'le de ilgilenir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Matmazel de Courton",
+      "object": "Bülent",
+      "explicit": "Mürebbiye – çocuk",
+      "implicit": "Gözetme/Koruma",
+      "weight": 35,
+      "evidence": "Mürebbiye konağın çocuklarıyla ilgilenir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Bülent",
+      "explicit": "Akraba (yeğen–çocuk)",
+      "implicit": "Güven",
+      "weight": 38,
+      "evidence": "Behlül konakta Bülent'le vakit geçirir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Matmazel de Courton",
+      "object": "Bihter",
+      "explicit": "Mürebbiye – ev hanımı",
+      "implicit": "Temkin/Şüphe",
+      "weight": 31,
+      "evidence": "Mürebbiye, Bihter'e karşı temkinlidir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihal",
+      "object": "Peyker",
+      "explicit": "Komşu/akraba aile",
+      "implicit": "Güven",
+      "weight": 20,
+      "evidence": "Nihal ile Peyker sosyal çevrede karşılaşır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Peyker",
+      "explicit": "Akraba (baldız çevresi)",
+      "implicit": "Güven",
+      "weight": 18,
+      "evidence": "Adnan Bey'in eşinin kız kardeşi.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Behlül",
+      "object": "Beşir",
+      "explicit": "Bey – uşak",
+      "implicit": "Temkin/Şüphe",
+      "weight": 33,
+      "evidence": "Beşir, Behlül'ün niyetinden şüphelenir.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Bülent",
+      "explicit": "Üvey anne – üvey oğul",
+      "implicit": "Endişe",
+      "weight": 18,
+      "evidence": "Bihter konağın çocuğu Bülent ile ilgilenmek zorundadır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nesrin",
+      "object": "Şayeste",
+      "explicit": "Hizmetçi arkadaşlar",
+      "implicit": "İş birliği",
+      "weight": 32,
+      "evidence": "Konak hizmetçileri birlikte çalışır.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Cemile",
+      "object": "Şakire Hanım",
+      "explicit": "Hizmetçi – kalfa",
+      "implicit": "İş birliği",
+      "weight": 19,
+      "evidence": "Konak hizmetinde birlikte bulunurlar.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Beşir",
+      "object": "Nesrin",
+      "explicit": "Hizmetkâr arkadaşlar",
+      "implicit": "İş birliği",
+      "weight": 20,
+      "evidence": "Konak hizmetkârları.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Bihter",
+      "object": "Nesrin",
+      "explicit": "Ev hanımı – hizmetçi",
+      "implicit": "Yardım",
+      "weight": 19,
+      "evidence": "Nesrin Bihter'e hizmet eder.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Şayeste",
+      "explicit": "Hanım – hizmetçi",
+      "implicit": "Yardım",
+      "weight": 15,
+      "evidence": "Şayeste hizmet eder.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Nihat Bey",
+      "object": "Bihter",
+      "explicit": "Enişte – baldız",
+      "implicit": "Güven",
+      "weight": 16,
+      "evidence": "Peyker'in eşi, Bihter'in eniştesi.",
+      "weight_source": "cooccurrence_512char_segment"
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Nihat Bey",
+      "explicit": "Akraba/tanıdık",
+      "implicit": "Güven",
+      "weight": 15,
+      "evidence": "Aile çevresinde karşılaşırlar.",
+      "weight_source": "cooccurrence_512char_segment"
+    }
+  ],
+  "weight_method": "Kenar agirligi = ~512 karakterlik segmentlerde co-occurrence. Segment: 1300"
+}

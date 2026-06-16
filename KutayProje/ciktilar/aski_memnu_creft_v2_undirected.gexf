@@ -1,0 +1,678 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-06-16">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="8" title="explicit" type="string" />
+      <attribute id="9" title="implicit" type="string" />
+      <attribute id="10" title="evidence" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="group" type="string" />
+      <attribute id="2" title="group_id" type="string" />
+      <attribute id="3" title="kind" type="string" />
+      <attribute id="4" title="mentions" type="long" />
+      <attribute id="5" title="pagerank" type="double" />
+      <attribute id="6" title="betweenness" type="double" />
+      <attribute id="7" title="degree" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Adnan Bey" label="Adnan Bey">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="36.16" />
+        <attvalues>
+          <attvalue for="0" value="Konağın efendisi, varlıklı dul" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="230" />
+          <attvalue for="5" value="0.0858361082460436" />
+          <attvalue for="6" value="0.1735374149659864" />
+          <attvalue for="7" value="11" />
+        </attvalues>
+      </node>
+      <node id="Bihter" label="Bihter">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="51.79" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in genç ikinci eşi" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="601" />
+          <attvalue for="5" value="0.13128238079633558" />
+          <attvalue for="6" value="0.1891836734693878" />
+          <attvalue for="7" value="12" />
+        </attvalues>
+      </node>
+      <node id="Behlül" label="Behlül">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="50.28" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in yeğeni, çapkın" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="640" />
+          <attvalue for="5" value="0.12688332098643904" />
+          <attvalue for="6" value="0.013333333333333334" />
+          <attvalue for="7" value="9" />
+        </attvalues>
+      </node>
+      <node id="Nihal" label="Nihal">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="70.0" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in kızı" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="1094" />
+          <attvalue for="5" value="0.18422741922445413" />
+          <attvalue for="6" value="0.07242630385487528" />
+          <attvalue for="7" value="12" />
+        </attvalues>
+      </node>
+      <node id="Bülent" label="Bülent">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="30.44" />
+        <attvalues>
+          <attvalue for="0" value="Adnan Bey'in küçük oğlu" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="sub" />
+          <attvalue for="4" value="250" />
+          <attvalue for="5" value="0.06919981934094523" />
+          <attvalue for="6" value="0.03970521541950114" />
+          <attvalue for="7" value="10" />
+        </attvalues>
+      </node>
+      <node id="Matmazel de Courton" label="Matmazel de Courton">
+        <viz:color r="201" g="58" b="58" a="1.0" />
+        <viz:size value="23.8" />
+        <attvalues>
+          <attvalue for="0" value="Nihal'in mürebbiyesi" />
+          <attvalue for="1" value="Ziyagil Konağı (Adnan Bey)" />
+          <attvalue for="2" value="ziyagil" />
+          <attvalue for="3" value="sub" />
+          <attvalue for="4" value="145" />
+          <attvalue for="5" value="0.04989953179285061" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="6" />
+        </attvalues>
+      </node>
+      <node id="Firdevs Hanım" label="Firdevs Hanım">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="28.93" />
+        <attvalues>
+          <attvalue for="0" value="Bihter ve Peyker'in annesi" />
+          <attvalue for="1" value="Melih Bey Takımı (Firdevs ailesi)" />
+          <attvalue for="2" value="melih" />
+          <attvalue for="3" value="main" />
+          <attvalue for="4" value="188" />
+          <attvalue for="5" value="0.06479220595312662" />
+          <attvalue for="6" value="0.023129251700680278" />
+          <attvalue for="7" value="8" />
+        </attvalues>
+      </node>
+      <node id="Peyker" label="Peyker">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="22.46" />
+        <attvalues>
+          <attvalue for="0" value="Bihter'in kız kardeşi" />
+          <attvalue for="1" value="Melih Bey Takımı (Firdevs ailesi)" />
+          <attvalue for="2" value="melih" />
+          <attvalue for="3" value="sub" />
+          <attvalue for="4" value="147" />
+          <attvalue for="5" value="0.045995359199408344" />
+          <attvalue for="6" value="0.009863945578231292" />
+          <attvalue for="7" value="7" />
+        </attvalues>
+      </node>
+      <node id="Nihat Bey" label="Nihat Bey">
+        <viz:color r="54" g="96" b="201" a="1.0" />
+        <viz:size value="13.65" />
+        <attvalues>
+          <attvalue for="0" value="Peyker'in eşi" />
+          <attvalue for="1" value="Melih Bey Takımı (Firdevs ailesi)" />
+          <attvalue for="2" value="melih" />
+          <attvalue for="3" value="sub" />
+          <attvalue for="4" value="38" />
+          <attvalue for="5" value="0.020371768559675367" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="4" />
+        </attvalues>
+      </node>
+      <node id="Beşir" label="Beşir">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="26.53" />
+        <attvalues>
+          <attvalue for="0" value="Uşak, Nihal'e bağlı" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="sub" />
+          <attvalue for="4" value="187" />
+          <attvalue for="5" value="0.05783539291056297" />
+          <attvalue for="6" value="0.03970521541950114" />
+          <attvalue for="7" value="10" />
+        </attvalues>
+      </node>
+      <node id="Şayeste" label="Şayeste">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="19.56" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="48" />
+          <attvalue for="5" value="0.03755301285257591" />
+          <attvalue for="6" value="0.01986394557823129" />
+          <attvalue for="7" value="8" />
+        </attvalues>
+      </node>
+      <node id="Şakire Hanım" label="Şakire Hanım">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="16.91" />
+        <attvalues>
+          <attvalue for="0" value="Kalfa / kâhya hanım" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="55" />
+          <attvalue for="5" value="0.02986377697882375" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="6" />
+        </attvalues>
+      </node>
+      <node id="Cemile" label="Cemile">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="15.64" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="40" />
+          <attvalue for="5" value="0.026172913508158386" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="6" />
+        </attvalues>
+      </node>
+      <node id="Nesrin" label="Nesrin">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="23.86" />
+        <attvalues>
+          <attvalue for="0" value="Hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="82" />
+          <attvalue for="5" value="0.050062125058222454" />
+          <attvalue for="6" value="0.05734693877551021" />
+          <attvalue for="7" value="11" />
+        </attvalues>
+      </node>
+      <node id="Süleyman Efendi" label="Süleyman Efendi">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="10.0" />
+        <attvalues>
+          <attvalue for="0" value="Konak hizmetkârı" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="9" />
+          <attvalue for="5" value="0.009760014985631857" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="1" />
+        </attvalues>
+      </node>
+      <node id="Katina" label="Katina">
+        <viz:color r="64" g="160" b="84" a="1.0" />
+        <viz:size value="10.17" />
+        <attvalues>
+          <attvalue for="0" value="Rum hizmetçi" />
+          <attvalue for="1" value="Hizmetkârlar" />
+          <attvalue for="2" value="hizmet" />
+          <attvalue for="3" value="minor" />
+          <attvalue for="4" value="13" />
+          <attvalue for="5" value="0.010264849606746344" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Adnan Bey" target="Nihal" id="0" label="Baba–kız | Aşk / Bağımlılık" weight="101">
+        <attvalues>
+          <attvalue for="8" value="Baba–kız" />
+          <attvalue for="9" value="Aşk / Bağımlılık" />
+          <attvalue for="10" value="Adnan Bey kızı Nihal'e düşkündür. || Nihal babasına bağlıdır; Bihter'in eve gelişini kıskançlıkla karşılar." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Bihter" id="1" label="Eş (karı-koca) | Aşk / Bağımlılık" weight="75">
+        <attvalues>
+          <attvalue for="8" value="Eş (karı-koca)" />
+          <attvalue for="9" value="Aşk / Bağımlılık" />
+          <attvalue for="10" value="Adnan Bey genç Bihter'e tutkuyla bağlanır, ona körü körüne güvenir. || Bihter konak ve servet için evlenir; zamanla ona karşı soğur." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Behlül" id="2" label="Amca–yeğen / Yeğen–amca | Güven / İhanet" weight="60">
+        <attvalues>
+          <attvalue for="8" value="Amca–yeğen / Yeğen–amca" />
+          <attvalue for="9" value="Güven / İhanet" />
+          <attvalue for="10" value="Behlül, amcası Adnan Bey'in karısıyla ilişkiye girerek ona ihanet eder. || Adnan Bey yeğeni Behlül'e güvenir, onu evine alır." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Bülent" id="3" label="Baba–oğul | Aşk" weight="31">
+        <attvalues>
+          <attvalue for="8" value="Baba–oğul" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="Adnan Bey küçük oğlu Bülent'e düşkündür." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Firdevs Hanım" id="4" label="Kayınvalide / eski talip | Kırgınlık/Hınç" weight="28">
+        <attvalues>
+          <attvalue for="8" value="Kayınvalide / eski talip" />
+          <attvalue for="9" value="Kırgınlık/Hınç" />
+          <attvalue for="10" value="Firdevs bir zamanlar Adnan Bey'e ilgi duymuş, kızıyla evlenmesine içerler." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Matmazel de Courton" id="5" label="Ev sahibi – mürebbiye | Güven" weight="26">
+        <attvalues>
+          <attvalue for="8" value="Ev sahibi – mürebbiye" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Adnan Bey ile kızının mürebbiyesi aynı konakta sık karşılaşır." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Peyker" id="6" label="Akraba (baldız çevresi) | Güven" weight="18">
+        <attvalues>
+          <attvalue for="8" value="Akraba (baldız çevresi)" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Adnan Bey'in eşinin kız kardeşi." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Nihat Bey" id="7" label="Akraba/tanıdık | Güven" weight="15">
+        <attvalues>
+          <attvalue for="8" value="Akraba/tanıdık" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Aile çevresinde karşılaşırlar." />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Beşir" id="8" label="" weight="12">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Nesrin" id="9" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Adnan Bey" target="Süleyman Efendi" id="10" label="Hizmetkâr – efendi | Güven" weight="2">
+        <attvalues>
+          <attvalue for="8" value="Hizmetkâr – efendi" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Süleyman Efendi konak hizmetkârıdır." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Behlül" id="11" label="Sevgililer / Yenge–yeğen / sevgililer | Tutku/Heves / Yasak aşk (Affair)" weight="163">
+        <attvalues>
+          <attvalue for="8" value="Sevgililer / Yenge–yeğen / sevgililer" />
+          <attvalue for="9" value="Tutku/Heves / Yasak aşk (Affair)" />
+          <attvalue for="10" value="Bihter ile Behlül arasındaki gizli, yasak ilişki romanın merkezidir. || Behlül Bihter'e ilgi duyar ama ilişki ilerledikçe soğur ve ondan uzaklaşır." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nihal" id="12" label="Üvey anne – üvey kız / Üvey kız – üvey anne | Hoşlanmama / Kırgınlık/Hınç" weight="142">
+        <attvalues>
+          <attvalue for="8" value="Üvey anne – üvey kız / Üvey kız – üvey anne" />
+          <attvalue for="9" value="Hoşlanmama / Kırgınlık/Hınç" />
+          <attvalue for="10" value="Bihter ile Nihal arasında baştan beri gerilim ve rekabet vardır. || Nihal üvey annesi Bihter'i benimsemez, ona karşı mesafelidir." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Firdevs Hanım" id="13" label="Anne–kız | Kırgınlık/Hınç / Kıskançlık" weight="70">
+        <attvalues>
+          <attvalue for="8" value="Anne–kız" />
+          <attvalue for="9" value="Kırgınlık/Hınç / Kıskançlık" />
+          <attvalue for="10" value="Bihter annesi Firdevs'in hafifliğinden tiksinir, ona benzemekten korkar. || Firdevs, kızının zengin Adnan Bey'le evlenmesini kıskanır." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Peyker" id="14" label="Kız kardeşler | Güven" weight="54">
+        <attvalues>
+          <attvalue for="8" value="Kız kardeşler" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Bihter sırlarını zaman zaman ablası Peyker'e açar." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Matmazel de Courton" id="15" label="Mürebbiye – ev hanımı | Temkin/Şüphe" weight="31">
+        <attvalues>
+          <attvalue for="8" value="Mürebbiye – ev hanımı" />
+          <attvalue for="9" value="Temkin/Şüphe" />
+          <attvalue for="10" value="Mürebbiye, Bihter'e karşı temkinlidir." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nesrin" id="16" label="Ev hanımı – hizmetçi | Yardım" weight="19">
+        <attvalues>
+          <attvalue for="8" value="Ev hanımı – hizmetçi" />
+          <attvalue for="9" value="Yardım" />
+          <attvalue for="10" value="Nesrin Bihter'e hizmet eder." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Bülent" id="17" label="Üvey anne – üvey oğul | Endişe" weight="18">
+        <attvalues>
+          <attvalue for="8" value="Üvey anne – üvey oğul" />
+          <attvalue for="9" value="Endişe" />
+          <attvalue for="10" value="Bihter konağın çocuğu Bülent ile ilgilenmek zorundadır." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Beşir" id="18" label="Uşak – hanım | Temkin/Şüphe" weight="18">
+        <attvalues>
+          <attvalue for="8" value="Uşak – hanım" />
+          <attvalue for="9" value="Temkin/Şüphe" />
+          <attvalue for="10" value="Beşir, Bihter ile Behlül'ün ilişkisinden şüphelenir." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Nihat Bey" id="19" label="Enişte – baldız | Güven" weight="16">
+        <attvalues>
+          <attvalue for="8" value="Enişte – baldız" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Peyker'in eşi, Bihter'in eniştesi." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Şayeste" id="20" label="Hizmetçi – hanım | Güven" weight="16">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi – hanım" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Şayeste Bihter'in hizmetindedir." />
+        </attvalues>
+      </edge>
+      <edge source="Bihter" target="Katina" id="21" label="Hizmetçi – hanım | Yardım" weight="5">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi – hanım" />
+          <attvalue for="9" value="Yardım" />
+          <attvalue for="10" value="Katina konakta hizmet eder." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Nihal" id="22" label="Nişanlı / Nişanlı (kur yapan) | Tek taraflı aşk / Yalan/Aldatma" weight="208">
+        <attvalues>
+          <attvalue for="8" value="Nişanlı / Nişanlı (kur yapan)" />
+          <attvalue for="9" value="Tek taraflı aşk / Yalan/Aldatma" />
+          <attvalue for="10" value="Behlül, Bihter ile ilişkisini sürdürürken Nihal'e talip olur. || Nihal Behlül'e saf bir aşkla bağlanır, ihaneti öğrenince yıkılır." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Firdevs Hanım" id="23" label="Akraba çevresi / tanıdık | Tutku/Heves" weight="66">
+        <attvalues>
+          <attvalue for="8" value="Akraba çevresi / tanıdık" />
+          <attvalue for="9" value="Tutku/Heves" />
+          <attvalue for="10" value="Firdevs Hanım hovarda Behlül'e ilgi/yakınlık duyar." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Bülent" id="24" label="Akraba (yeğen–çocuk) | Güven" weight="38">
+        <attvalues>
+          <attvalue for="8" value="Akraba (yeğen–çocuk)" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Behlül konakta Bülent'le vakit geçirir." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Matmazel de Courton" id="25" label="Tanıdık | Endişe" weight="38">
+        <attvalues>
+          <attvalue for="8" value="Tanıdık" />
+          <attvalue for="9" value="Endişe" />
+          <attvalue for="10" value="Mürebbiye, Behlül'ün Nihal'e kur yapmasını başta destekler, sonra kaygılanır." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Peyker" id="26" label="Geçmiş flört | Tutku/Heves" weight="36">
+        <attvalues>
+          <attvalue for="8" value="Geçmiş flört" />
+          <attvalue for="9" value="Tutku/Heves" />
+          <attvalue for="10" value="Behlül daha önce Peyker'e de ilgi göstermiştir." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Beşir" id="27" label="Bey – uşak | Temkin/Şüphe" weight="33">
+        <attvalues>
+          <attvalue for="8" value="Bey – uşak" />
+          <attvalue for="9" value="Temkin/Şüphe" />
+          <attvalue for="10" value="Beşir, Behlül'ün niyetinden şüphelenir." />
+        </attvalues>
+      </edge>
+      <edge source="Behlül" target="Nesrin" id="28" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Bülent" id="29" label="Kardeşler | Gözetme/Koruma" weight="116">
+        <attvalues>
+          <attvalue for="8" value="Kardeşler" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="Nihal küçük kardeşi Bülent'i korur." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Matmazel de Courton" id="30" label="Mürebbiye–öğrenci / Öğrenci–mürebbiye | Bağımlılık / Gözetme/Koruma" weight="83">
+        <attvalues>
+          <attvalue for="8" value="Mürebbiye–öğrenci / Öğrenci–mürebbiye" />
+          <attvalue for="9" value="Bağımlılık / Gözetme/Koruma" />
+          <attvalue for="10" value="Nihal, annesiz büyürken mürebbiyesine sıkıca bağlanır. || Matmazel de Courton Nihal'i bir anne gibi gözetir." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Beşir" id="31" label="Uşak – hanım | Tek taraflı aşk" weight="83">
+        <attvalues>
+          <attvalue for="8" value="Uşak – hanım" />
+          <attvalue for="9" value="Tek taraflı aşk" />
+          <attvalue for="10" value="Hasta uşak Beşir Nihal'e karşılıksız bir bağlılık/aşk besler." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Firdevs Hanım" id="32" label="Üvey aile çevresi | Hoşlanmama" weight="58">
+        <attvalues>
+          <attvalue for="8" value="Üvey aile çevresi" />
+          <attvalue for="9" value="Hoşlanmama" />
+          <attvalue for="10" value="Firdevs ve Nihal aynı çevrede gergin biçimde bulunur." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Nesrin" id="33" label="Hizmetçi – hanım | Yardım" weight="48">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi – hanım" />
+          <attvalue for="9" value="Yardım" />
+          <attvalue for="10" value="Nesrin konak hizmetçilerindendir." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Şakire Hanım" id="34" label="Kalfa – hanım | Gözetme/Koruma" weight="30">
+        <attvalues>
+          <attvalue for="8" value="Kalfa – hanım" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="Konak kalfası Şakire Hanım ev işlerini ve çocukları gözetir." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Şayeste" id="35" label="" weight="28">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Cemile" id="36" label="Hizmetçi – hanım | Yardım" weight="22">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi – hanım" />
+          <attvalue for="9" value="Yardım" />
+          <attvalue for="10" value="Cemile konak hizmetinde Nihal'e yardımcı olur." />
+        </attvalues>
+      </edge>
+      <edge source="Nihal" target="Peyker" id="37" label="Komşu/akraba aile | Güven" weight="20">
+        <attvalues>
+          <attvalue for="8" value="Komşu/akraba aile" />
+          <attvalue for="9" value="Güven" />
+          <attvalue for="10" value="Nihal ile Peyker sosyal çevrede karşılaşır." />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Beşir" id="38" label="Uşak – çocuk | Gözetme/Koruma" weight="38">
+        <attvalues>
+          <attvalue for="8" value="Uşak – çocuk" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="Beşir konakta Bülent'le de ilgilenir." />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Matmazel de Courton" id="39" label="Mürebbiye – çocuk | Gözetme/Koruma" weight="35">
+        <attvalues>
+          <attvalue for="8" value="Mürebbiye – çocuk" />
+          <attvalue for="9" value="Gözetme/Koruma" />
+          <attvalue for="10" value="Mürebbiye konağın çocuklarıyla ilgilenir." />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Nesrin" id="40" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Şakire Hanım" id="41" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Şayeste" id="42" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Bülent" target="Cemile" id="43" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Matmazel de Courton" target="Beşir" id="44" label="" weight="19">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Peyker" id="45" label="Anne–kız | Endişe" weight="38">
+        <attvalues>
+          <attvalue for="8" value="Anne–kız" />
+          <attvalue for="9" value="Endişe" />
+          <attvalue for="10" value="Firdevs'in diğer kızı Peyker ile ilişkisi." />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Nesrin" id="46" label="" weight="15">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Şayeste" id="47" label="Hanım – hizmetçi | Yardım" weight="15">
+        <attvalues>
+          <attvalue for="8" value="Hanım – hizmetçi" />
+          <attvalue for="9" value="Yardım" />
+          <attvalue for="10" value="Şayeste hizmet eder." />
+        </attvalues>
+      </edge>
+      <edge source="Firdevs Hanım" target="Nihat Bey" id="48" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Peyker" target="Nihat Bey" id="49" label="Eş | Aşk" weight="17">
+        <attvalues>
+          <attvalue for="8" value="Eş" />
+          <attvalue for="9" value="Aşk" />
+          <attvalue for="10" value="Peyker, Nihat Bey ile evli, görece huzurlu bir hayat sürer." />
+        </attvalues>
+      </edge>
+      <edge source="Peyker" target="Nesrin" id="50" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Nesrin" id="51" label="Hizmetkâr arkadaşlar | İş birliği" weight="20">
+        <attvalues>
+          <attvalue for="8" value="Hizmetkâr arkadaşlar" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="Konak hizmetkârları." />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Şayeste" id="52" label="Hizmetkâr arkadaşları | İş birliği" weight="17">
+        <attvalues>
+          <attvalue for="8" value="Hizmetkâr arkadaşları" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="Konak hizmetkârları olarak aynı ortamda bulunurlar." />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Cemile" id="53" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Beşir" target="Şakire Hanım" id="54" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şayeste" target="Nesrin" id="55" label="Hizmetçi arkadaşlar | İş birliği" weight="32">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi arkadaşlar" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="Konak hizmetçileri birlikte çalışır." />
+        </attvalues>
+      </edge>
+      <edge source="Şayeste" target="Şakire Hanım" id="56" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şayeste" target="Cemile" id="57" label="" weight="10">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Şakire Hanım" target="Cemile" id="58" label="Hizmetçi – kalfa | İş birliği" weight="19">
+        <attvalues>
+          <attvalue for="8" value="Hizmetçi – kalfa" />
+          <attvalue for="9" value="İş birliği" />
+          <attvalue for="10" value="Konak hizmetinde birlikte bulunurlar." />
+        </attvalues>
+      </edge>
+      <edge source="Şakire Hanım" target="Nesrin" id="59" label="" weight="14">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+      <edge source="Cemile" target="Nesrin" id="60" label="" weight="11">
+        <attvalues>
+          <attvalue for="8" value="" />
+          <attvalue for="9" value="" />
+          <attvalue for="10" value="" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

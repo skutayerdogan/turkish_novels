@@ -1,0 +1,10 @@
+anthropic
+openai
+ollama
+python-dotenv
+networkx
+scipy
+pypdf
+PyPDF2
+pymupdf
+easyocr

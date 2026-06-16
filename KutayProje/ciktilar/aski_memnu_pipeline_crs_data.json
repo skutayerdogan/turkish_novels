@@ -1,0 +1,775 @@
+{
+  "novel": "Aşk-ı Memnu (pipeline taraması)",
+  "method": "CREFT-TR otomatik (deterministik+Claude yorum)",
+  "groups": [
+    {
+      "id": "g0",
+      "name": "Ziyagil Konağı",
+      "color": [
+        201,
+        58,
+        58
+      ]
+    },
+    {
+      "id": "g1",
+      "name": "Melih Bey Takımı",
+      "color": [
+        54,
+        96,
+        201
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "Hizmetkârlar",
+      "color": [
+        64,
+        160,
+        84
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "name": "Adnan Bey",
+      "role": "Konağın efendisi",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 230
+    },
+    {
+      "name": "Bihter",
+      "role": "Adnan Bey'in genç eşi",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 601
+    },
+    {
+      "name": "Behlül",
+      "role": "Adnan Bey'in yeğeni",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 640
+    },
+    {
+      "name": "Nihal",
+      "role": "Adnan Bey'in kızı",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 1094
+    },
+    {
+      "name": "Bülent",
+      "role": "Adnan Bey'in oğlu",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 251
+    },
+    {
+      "name": "Matmazel de Courton",
+      "role": "Mürebbiye",
+      "group": "g0",
+      "kind": "main",
+      "mentions": 279
+    },
+    {
+      "name": "Firdevs Hanım",
+      "role": "Bihter ve Peyker'in annesi",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 188
+    },
+    {
+      "name": "Peyker",
+      "role": "Bihter'in kız kardeşi",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 147
+    },
+    {
+      "name": "Nihat Bey",
+      "role": "Peyker'in eşi",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 38
+    },
+    {
+      "name": "Melih Bey",
+      "role": "Firdevs'in müteveffa eşi (aile adı)",
+      "group": "g1",
+      "kind": "main",
+      "mentions": 23
+    },
+    {
+      "name": "Beşir",
+      "role": "Uşak",
+      "group": "g2",
+      "kind": "main",
+      "mentions": 187
+    },
+    {
+      "name": "Şakire Hanım",
+      "role": "Kalfa",
+      "group": "g2",
+      "kind": "main",
+      "mentions": 55
+    },
+    {
+      "name": "Nesrin",
+      "role": "Hizmetçi",
+      "group": "g2",
+      "kind": "main",
+      "mentions": 82
+    },
+    {
+      "name": "Şayeste",
+      "role": "Hizmetçi",
+      "group": "g2",
+      "kind": "main",
+      "mentions": 48
+    },
+    {
+      "name": "Cemile",
+      "role": "Hizmetçi",
+      "group": "g2",
+      "kind": "main",
+      "mentions": 40
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "Adnan Bey",
+      "object": "Bihter",
+      "explicit": "Eş (karı-koca)",
+      "implicit": "Aşk",
+      "weight": 75,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihter",
+      "object": "Peyker",
+      "explicit": "Kız kardeşler",
+      "implicit": "Güven",
+      "weight": 54,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihter",
+      "object": "Firdevs Hanım",
+      "explicit": "Anne–kız",
+      "implicit": "Kırgınlık",
+      "weight": 70,
+      "evidence": ""
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Melih Bey",
+      "explicit": "Eş (müteveffa)",
+      "implicit": "Özlem",
+      "weight": 4,
+      "evidence": ""
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Peyker",
+      "explicit": "Anne–kız",
+      "implicit": "Endişe",
+      "weight": 38,
+      "evidence": ""
+    },
+    {
+      "subject": "Nihat Bey",
+      "object": "Peyker",
+      "explicit": "Eş",
+      "implicit": "Aşk",
+      "weight": 17,
+      "evidence": ""
+    },
+    {
+      "subject": "Bülent",
+      "object": "Nihal",
+      "explicit": "Kardeşler",
+      "implicit": "Gözetme/Koruma",
+      "weight": 117,
+      "evidence": ""
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Nihal",
+      "explicit": "Baba–kız",
+      "implicit": "Aşk",
+      "weight": 101,
+      "evidence": ""
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Bülent",
+      "explicit": "Baba–oğul",
+      "implicit": "Aşk",
+      "weight": 31,
+      "evidence": ""
+    },
+    {
+      "subject": "Matmazel de Courton",
+      "object": "Nihal",
+      "explicit": "Mürebbiye–öğrenci",
+      "implicit": "Gözetme/Koruma",
+      "weight": 88,
+      "evidence": ""
+    },
+    {
+      "subject": "Behlül",
+      "object": "Nihal",
+      "explicit": "Nişanlı",
+      "implicit": "Tek taraflı aşk",
+      "weight": 208,
+      "evidence": ""
+    },
+    {
+      "subject": "Beşir",
+      "object": "Nihal",
+      "explicit": "Uşak–hanım",
+      "implicit": "Tek taraflı aşk",
+      "weight": 83,
+      "evidence": ""
+    },
+    {
+      "subject": "Adnan Bey",
+      "object": "Matmazel de Courton",
+      "explicit": "Ev sahibi–mürebbiye",
+      "implicit": "Güven",
+      "weight": 26,
+      "evidence": ""
+    },
+    {
+      "subject": "Behlül",
+      "object": "Firdevs Hanım",
+      "explicit": "Akraba çevresi",
+      "implicit": "Tutku/Heves",
+      "weight": 66,
+      "evidence": ""
+    },
+    {
+      "subject": "Firdevs Hanım",
+      "object": "Nihal",
+      "explicit": "Üvey aile çevresi",
+      "implicit": "Hoşlanmama",
+      "weight": 58,
+      "evidence": ""
+    },
+    {
+      "subject": "Bihter",
+      "object": "Nihal",
+      "explicit": "Üvey anne – üvey kız",
+      "implicit": "Hoşlanmama",
+      "weight": 142,
+      "evidence": ""
+    },
+    {
+      "subject": "Behlül",
+      "object": "Bihter",
+      "explicit": "Yenge–yeğen / sevgililer",
+      "implicit": "Yasak aşk",
+      "weight": 163,
+      "evidence": ""
+    }
+  ],
+  "cooccurrence": [
+    {
+      "a": "Adnan Bey",
+      "b": "Bihter",
+      "weight": 75
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Peyker",
+      "weight": 18
+    },
+    {
+      "a": "Bihter",
+      "b": "Peyker",
+      "weight": 54
+    },
+    {
+      "a": "Bihter",
+      "b": "Firdevs Hanım",
+      "weight": 70
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Melih Bey",
+      "weight": 4
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Melih Bey",
+      "weight": 2
+    },
+    {
+      "a": "Melih Bey",
+      "b": "Peyker",
+      "weight": 1
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Peyker",
+      "weight": 38
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Firdevs Hanım",
+      "weight": 28
+    },
+    {
+      "a": "Bihter",
+      "b": "Nihat Bey",
+      "weight": 16
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Nihat Bey",
+      "weight": 10
+    },
+    {
+      "a": "Nihat Bey",
+      "b": "Peyker",
+      "weight": 17
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Nihat Bey",
+      "weight": 15
+    },
+    {
+      "a": "Bihter",
+      "b": "Melih Bey",
+      "weight": 2
+    },
+    {
+      "a": "Melih Bey",
+      "b": "Nihat Bey",
+      "weight": 1
+    },
+    {
+      "a": "Bülent",
+      "b": "Nihal",
+      "weight": 117
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Nihal",
+      "weight": 101
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Şakire Hanım",
+      "weight": 7
+    },
+    {
+      "a": "Nihal",
+      "b": "Şakire Hanım",
+      "weight": 30
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Nesrin",
+      "weight": 11
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Bülent",
+      "weight": 31
+    },
+    {
+      "a": "Bülent",
+      "b": "Nesrin",
+      "weight": 14
+    },
+    {
+      "a": "Nesrin",
+      "b": "Nihal",
+      "weight": 48
+    },
+    {
+      "a": "Bülent",
+      "b": "Matmazel de Courton",
+      "weight": 38
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Nihal",
+      "weight": 88
+    },
+    {
+      "a": "Beşir",
+      "b": "Bülent",
+      "weight": 39
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Behlül",
+      "weight": 60
+    },
+    {
+      "a": "Behlül",
+      "b": "Bülent",
+      "weight": 38
+    },
+    {
+      "a": "Behlül",
+      "b": "Nihal",
+      "weight": 208
+    },
+    {
+      "a": "Behlül",
+      "b": "Matmazel de Courton",
+      "weight": 40
+    },
+    {
+      "a": "Beşir",
+      "b": "Peyker",
+      "weight": 5
+    },
+    {
+      "a": "Beşir",
+      "b": "Nesrin",
+      "weight": 20
+    },
+    {
+      "a": "Beşir",
+      "b": "Nihal",
+      "weight": 83
+    },
+    {
+      "a": "Beşir",
+      "b": "Cemile",
+      "weight": 11
+    },
+    {
+      "a": "Beşir",
+      "b": "Matmazel de Courton",
+      "weight": 19
+    },
+    {
+      "a": "Beşir",
+      "b": "Şakire Hanım",
+      "weight": 10
+    },
+    {
+      "a": "Beşir",
+      "b": "Şayeste",
+      "weight": 17
+    },
+    {
+      "a": "Bülent",
+      "b": "Cemile",
+      "weight": 10
+    },
+    {
+      "a": "Bülent",
+      "b": "Şakire Hanım",
+      "weight": 14
+    },
+    {
+      "a": "Bülent",
+      "b": "Şayeste",
+      "weight": 11
+    },
+    {
+      "a": "Cemile",
+      "b": "Matmazel de Courton",
+      "weight": 9
+    },
+    {
+      "a": "Cemile",
+      "b": "Nihal",
+      "weight": 22
+    },
+    {
+      "a": "Cemile",
+      "b": "Şakire Hanım",
+      "weight": 19
+    },
+    {
+      "a": "Cemile",
+      "b": "Şayeste",
+      "weight": 10
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Şakire Hanım",
+      "weight": 11
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Şayeste",
+      "weight": 9
+    },
+    {
+      "a": "Nihal",
+      "b": "Şayeste",
+      "weight": 28
+    },
+    {
+      "a": "Şakire Hanım",
+      "b": "Şayeste",
+      "weight": 14
+    },
+    {
+      "a": "Cemile",
+      "b": "Nesrin",
+      "weight": 11
+    },
+    {
+      "a": "Nesrin",
+      "b": "Şayeste",
+      "weight": 32
+    },
+    {
+      "a": "Behlül",
+      "b": "Beşir",
+      "weight": 33
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Matmazel de Courton",
+      "weight": 26
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Nesrin",
+      "weight": 8
+    },
+    {
+      "a": "Nesrin",
+      "b": "Şakire Hanım",
+      "weight": 14
+    },
+    {
+      "a": "Behlül",
+      "b": "Şakire Hanım",
+      "weight": 6
+    },
+    {
+      "a": "Behlül",
+      "b": "Firdevs Hanım",
+      "weight": 66
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Nihal",
+      "weight": 58
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Melih Bey",
+      "weight": 1
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Beşir",
+      "weight": 12
+    },
+    {
+      "a": "Behlül",
+      "b": "Cemile",
+      "weight": 3
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Şayeste",
+      "weight": 9
+    },
+    {
+      "a": "Bihter",
+      "b": "Bülent",
+      "weight": 18
+    },
+    {
+      "a": "Bihter",
+      "b": "Matmazel de Courton",
+      "weight": 31
+    },
+    {
+      "a": "Bihter",
+      "b": "Nihal",
+      "weight": 142
+    },
+    {
+      "a": "Beşir",
+      "b": "Bihter",
+      "weight": 18
+    },
+    {
+      "a": "Bihter",
+      "b": "Cemile",
+      "weight": 6
+    },
+    {
+      "a": "Nihal",
+      "b": "Peyker",
+      "weight": 20
+    },
+    {
+      "a": "Behlül",
+      "b": "Bihter",
+      "weight": 163
+    },
+    {
+      "a": "Bihter",
+      "b": "Nesrin",
+      "weight": 19
+    },
+    {
+      "a": "Bihter",
+      "b": "Şakire Hanım",
+      "weight": 8
+    },
+    {
+      "a": "Bihter",
+      "b": "Şayeste",
+      "weight": 16
+    },
+    {
+      "a": "Behlül",
+      "b": "Şayeste",
+      "weight": 8
+    },
+    {
+      "a": "Bülent",
+      "b": "Nihat Bey",
+      "weight": 4
+    },
+    {
+      "a": "Behlül",
+      "b": "Peyker",
+      "weight": 36
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Peyker",
+      "weight": 6
+    },
+    {
+      "a": "Bülent",
+      "b": "Peyker",
+      "weight": 5
+    },
+    {
+      "a": "Cemile",
+      "b": "Firdevs Hanım",
+      "weight": 3
+    },
+    {
+      "a": "Cemile",
+      "b": "Nihat Bey",
+      "weight": 1
+    },
+    {
+      "a": "Cemile",
+      "b": "Peyker",
+      "weight": 3
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Matmazel de Courton",
+      "weight": 7
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Nesrin",
+      "weight": 15
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Şakire Hanım",
+      "weight": 5
+    },
+    {
+      "a": "Firdevs Hanım",
+      "b": "Şayeste",
+      "weight": 15
+    },
+    {
+      "a": "Matmazel de Courton",
+      "b": "Nihat Bey",
+      "weight": 6
+    },
+    {
+      "a": "Nesrin",
+      "b": "Nihat Bey",
+      "weight": 2
+    },
+    {
+      "a": "Nesrin",
+      "b": "Peyker",
+      "weight": 11
+    },
+    {
+      "a": "Nihal",
+      "b": "Nihat Bey",
+      "weight": 9
+    },
+    {
+      "a": "Nihat Bey",
+      "b": "Şakire Hanım",
+      "weight": 2
+    },
+    {
+      "a": "Nihat Bey",
+      "b": "Şayeste",
+      "weight": 2
+    },
+    {
+      "a": "Peyker",
+      "b": "Şakire Hanım",
+      "weight": 4
+    },
+    {
+      "a": "Peyker",
+      "b": "Şayeste",
+      "weight": 9
+    },
+    {
+      "a": "Behlül",
+      "b": "Nihat Bey",
+      "weight": 8
+    },
+    {
+      "a": "Beşir",
+      "b": "Nihat Bey",
+      "weight": 1
+    },
+    {
+      "a": "Behlül",
+      "b": "Nesrin",
+      "weight": 14
+    },
+    {
+      "a": "Bülent",
+      "b": "Firdevs Hanım",
+      "weight": 7
+    },
+    {
+      "a": "Beşir",
+      "b": "Firdevs Hanım",
+      "weight": 7
+    },
+    {
+      "a": "Behlül",
+      "b": "Melih Bey",
+      "weight": 2
+    },
+    {
+      "a": "Melih Bey",
+      "b": "Nihal",
+      "weight": 1
+    },
+    {
+      "a": "Adnan Bey",
+      "b": "Cemile",
+      "weight": 1
+    }
+  ]
+}
